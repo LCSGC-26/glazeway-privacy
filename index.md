@@ -1,6 +1,6 @@
 # Privacy Policy for Glazeway
 
-**Last updated: 23 October 2026**
+**Last updated: 30 November 2026**
 
 This policy explains what Glazeway does with your information. It is short
 because the game does very little.
@@ -16,9 +16,9 @@ us, it is not synced between your devices, and deleting the app deletes it.
 
 ## What we collect
 
-**We collect nothing.** There is no account, no sign-in, no analytics, and no
-telemetry. The game does not send us any information about you or how you
-play, and it works with no network connection at all.
+**From players, we collect nothing.** There is no account, no sign-in, no
+analytics, and no telemetry. The game does not send us any information about
+you or how you play, and it works with no network connection at all.
 
 ## Advertising
 
